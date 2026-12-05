@@ -1,0 +1,5 @@
+# Tested with Python 3.10, PyTorch 2.6.0 (CUDA) and MONAI 1.5.2.
+# Install PyTorch for your CUDA version first: https://pytorch.org/get-started/locally/
+torch>=2.1
+monai==1.5.2
+einops
